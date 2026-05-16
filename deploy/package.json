@@ -1,0 +1,13 @@
+{
+    "name": "modpodcast",
+    "main": "index.ts",
+    "devDependencies": {
+        "@types/node": "^18",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "@adversetechnology/hosting": "github:adversetechnology/hosting",
+        "@pulumi/digitalocean": "^4.0.0",
+        "@pulumi/pulumi": "^3.113.0"
+    }
+}
